@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazar (n1xyy) - Windows XP Portfolio</title>
+    <!-- XP.css Framework -->
+    <link rel="stylesheet" href="https://unpkg.com/xp.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-container">
+        <div class="sticky-container">
+            <div class="video-wrapper" id="video-wrapper">
+                <video id="zoom-video" src="My project (22).mp4" muted playsinline preload="auto"></video>
+            
+                <div id="xp-ui" class="hidden-ui">
+                <div id="desktop">
+                    <div id="desktop-bg" style="position:absolute; top:0; left:0; width:100%; height:100%; background: url('image.png') no-repeat center center; background-size: cover; z-index: -1; opacity: 0;"></div>
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-window="about-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/user_computer-0.png" alt="About">
+                <span>About Me</span>
+            </div>
+            <div class="desktop-icon" data-window="skills-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/network_cool_two_pcs-0.png" alt="Tech Stack">
+                <span>Tech Stack</span>
+            </div>
+            <div class="desktop-icon" data-window="services-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/gears-0.png" alt="Services">
+                <span>Services</span>
+            </div>
+            <div class="desktop-icon" data-window="projects-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/directory_open_file_mydocs-4.png" alt="Projects">
+                <span>Projects</span>
+            </div>
+            <div class="desktop-icon" data-window="contact-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/directory_closed-4.png" alt="Contacts">
+                <span>Contacts</span>
+            </div>
+            <div class="desktop-icon" data-window="contact-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/msn2-1.png" alt="Contact">
+                <span>Contact</span>
+            </div>
+        </div>
+
+        <!-- Windows -->
+        <!-- About Window -->
+        <div class="window draggable" id="about-window" style="display: none; top: 50px; left: 100px; width: 350px;">
+            <div class="title-bar">
+                <div class="title-bar-text">About Me</div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize"></button>
+                    <button aria-label="Maximize"></button>
+                    <button aria-label="Close" class="close-btn"></button>
+                </div>
+            </div>
+            <div class="window-body">
+                <p><strong>Name:</strong> Nazar / n1xyy</p>
+                <p><strong>Focus:</strong> Websites, PWA, Telegram Bots, iOS</p>
+                <p><strong>Status:</strong> Open for orders</p>
+                <br>
+                <p>Делаю сайты, лендинги, PWA и Telegram боты под ключ. Реальные проекты, адекватные сроки и цены.</p>
+            </div>
+        </div>
+
+        <!-- Tech Stack Window -->
+        <div class="window draggable" id="skills-window" style="display: none; top: 80px; left: 150px; width: 400px;">
+            <div class="title-bar">
+                <div class="title-bar-text">Tech Stack</div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize"></button>
+                    <button aria-label="Maximize"></button>
+                    <button aria-label="Close" class="close-btn"></button>
+                </div>
+            </div>
+            <div class="window-body">
+                <fieldset>
+                    <legend>Backend</legend>
+                    <p>Python, Node.js, REST API, WebSockets</p>
+                </fieldset>
+                <fieldset>
+                    <legend>Databases</legend>
+                    <p>PostgreSQL, MongoDB, SQL/NoSQL</p>
+                </fieldset>
+                <fieldset>
+                    <legend>Mobile & Web</legend>
+                    <p>SwiftUI/iOS, HTML/CSS, React/Vite</p>
+                </fieldset>
+                <fieldset>
+                    <legend>Automation</legend>
+                    <p>Telegram Bots, Scraping, Analytics</p>
+                </fieldset>
+                <fieldset>
+                    <legend>Frontend</legend>
+                    <p>React/Next.js, TailwindCSS, HTML/JS</p>
+                </fieldset>
+            </div>
+        </div>
+
+        <!-- Services Window -->
+        <div class="window draggable" id="services-window" style="display: none; top: 110px; left: 200px; width: 450px;">
+            <div class="title-bar">
+                <div class="title-bar-text">Services</div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize"></button>
+                    <button aria-label="Maximize"></button>
+                    <button aria-label="Close" class="close-btn"></button>
+                </div>
+            </div>
+            <div class="window-body">
+                <ul class="tree-view">
+                    <li>
+                        <strong>Лендинг</strong> (от $120)
+                        <ul><li>Одна страница под ключ. Дизайн, верстка, деплой.</li></ul>
+                    </li>
+                    <li>
+                        <strong>Сайт-визитка</strong> (от $80)
+                        <ul><li>3–5 страниц. Контакты, о себе, услуги.</li></ul>
+                    </li>
+                    <li>
+                        <strong>PWA / Веб-приложение</strong> (от $300)
+                        <ul><li>Полноценное приложение в браузере.</li></ul>
+                    </li>
+                    <li>
+                        <strong>Telegram Бот / Mini App</strong> (от $100)
+                        <ul><li>Автоматизация, магазин, уведомления.</li></ul>
+                    </li>
+                    <li>
+                        <strong>iOS Приложение</strong> (от $600)
+                        <ul><li>SwiftUI, нативное. MVP под ключ.</li></ul>
+                    </li>
+                    <li>
+                        <strong>Интернет-магазин</strong> (от $350)
+                        <ul><li>Каталог, корзина, оплата.</li></ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Projects Window -->
+        <div class="window draggable" id="projects-window" style="display: none; top: 60px; left: 300px; width: 500px; height: 400px;">
+            <div class="title-bar">
+                <div class="title-bar-text">Projects</div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize"></button>
+                    <button aria-label="Maximize"></button>
+                    <button aria-label="Close" class="close-btn"></button>
+                </div>
+            </div>
+            <div class="window-body" style="height: calc(100% - 40px); overflow-y: auto;">
+                <div class="project-item">
+                    <h4>МПМЕК — Розклад студента</h4>
+                    <p>PWA · Telegram Bot · EdTech</p>
+                    <p>Бесплатное PWA-приложение для студентов Могилев-Подольского колледжа. Расписание пар, замены, домашние задания, push-уведомления.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>NexLearn — LMS платформа</h4>
+                    <p>LMS · Fullstack · B2B</p>
+                    <p>Веб-ориентированная LMS для центров повышения квалификации. Управление курсами, автоматическое тестирование.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>CheckIt — AI валідатор бізнес-ідей</h4>
+                    <p>AI · SaaS · Hackathon</p>
+                    <p>AI-платформа для оценки стартап-идей. Анализ рынка, конкурентов, рисков и бизнес-модели за секунды.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>ResumeAI — AI конструктор резюме</h4>
+                    <p>AI · SaaS · HR Tech</p>
+                    <p>AI-конструктор резюме с ATS-оптимизацией. Адаптация под конкретную вакансию, генерация сопроводительных писем.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>DevToolKit — Інструменти розробника</h4>
+                    <p>PWA · Telegram Mini App · Dev Tools</p>
+                    <p>Набор утилит для разработчиков: Color Picker, CSS Generator, JSON Formatter, Pomodoro таймер.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>Libify — Читалка книг</h4>
+                    <p>PWA · Reader · Consumer App</p>
+                    <p>PWA-читалка книг с доступом к тысячам произведений. Поддержка FB2 и PDF, оффлайн режим.</p>
+                </div>
+                <hr>
+                <div class="project-item">
+                    <h4>GreeceTravel — Лендинг для паломницьких поїздок</h4>
+                    <p>Landing Page · Client Work · SEO</p>
+                    <p>Лендинг под ключ для организатора поездок Украина→Греция. Маршрут, FAQ, форма бронирования.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Window -->
+        <div class="window draggable" id="contact-window" style="display: none; top: 150px; left: 400px; width: 300px;">
+            <div class="title-bar">
+                <div class="title-bar-text">Contact</div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize"></button>
+                    <button aria-label="Maximize"></button>
+                    <button aria-label="Close" class="close-btn"></button>
+                </div>
+            </div>
+            <div class="window-body">
+                <p>// status: open_for_orders</p>
+                <p>Есть задача — напишите. Обсужу, оценю, предложу решение. Отвечаю быстро.</p>
+                <div style="margin-top: 15px; display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://t.me/sadbillionaire" target="_blank"><button>Написать в Telegram</button></a>
+                    <a href="https://github.com/nazarn1xyy" target="_blank"><button>GitHub</button></a>
+                </div>
+                <p style="margin-top: 15px; font-size: 10px; color: #666;">// предоплата 50% · ТЗ до старта · сроки фиксируются</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+        <button class="start-btn" id="start-btn">
+            <img src="https://win98icons.alexmeub.com/icons/png/windows-0.png" alt="Start" style="width:16px; margin-right:4px;">
+            Start
+        </button>
+        <div class="taskbar-tasks" id="taskbar-tasks"></div>
+    </div>
+
+    <!-- Start Menu -->
+    <div class="start-menu" id="start-menu" style="display: none;">
+        <div class="start-menu-banner">
+            <span class="banner-text">Nazar / n1xyy</span>
+        </div>
+        <div class="start-menu-items">
+            <div class="start-menu-item" data-window="about-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/user_computer-0.png" alt="Icon">
+                <span>About Me</span>
+            </div>
+            <div class="start-menu-item" data-window="skills-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/network_cool_two_pcs-0.png" alt="Icon">
+                <span>Tech Stack</span>
+            </div>
+            <div class="start-menu-item" data-window="services-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/gears-0.png" alt="Icon">
+                <span>Services</span>
+            </div>
+            <div class="start-menu-item" data-window="projects-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/directory_open_file_mydocs-4.png" alt="Icon">
+                <span>Projects</span>
+            </div>
+            <div class="start-menu-item" data-window="contact-window">
+                <img src="https://win98icons.alexmeub.com/icons/png/msn2-1.png" alt="Icon">
+                <span>Contact</span>
+            </div>
+        </div>
+    </div>
+
+        </div> <!-- /xp-ui -->
+            </div> <!-- /video-wrapper -->
+        </div> <!-- /sticky-container -->
+    </div> <!-- /scroll-container -->
+    
+    <script src="script.js"></script>
+</body>
+</html>
